@@ -1,0 +1,78 @@
+<div class="dashboard-page">
+    <section class="welcome-box">
+        <div class="user-info">
+            <h2>Salut, Kouassi <i class="fa-solid fa-hand-wave text-primary"></i></h2>
+            <p>Où envoyez-vous un colis aujourd'hui ?</p>
+        </div>
+        <div class="points-badge">
+            <i class="fa-solid fa-crown"></i>
+            <span>450 pts</span>
+        </div>
+    </section>
+
+    <section class="quick-actions">
+        <button class="action-card" routerLink="/client/new-order">
+            <div class="action-icon order">
+                <i class="fa-solid fa-paper-plane"></i>
+            </div>
+            <span>Envoyer</span>
+        </button>
+        <button class="action-card">
+            <div class="action-icon track">
+                <i class="fa-solid fa-location-crosshairs"></i>
+            </div>
+            <span>Suivre</span>
+        </button>
+    </section>
+
+    <section class="orders-section">
+        <div class="section-header">
+            <h3>Commandes récentes</h3>
+            <a href="#" class="view-all">Voir tout</a>
+        </div>
+
+        <!-- Active Order -->
+        <div class="card order-card active-pulse">
+            <div class="order-id">#CMD-8291</div>
+            <div class="order-details">
+                <div class="route">
+                    <div class="point">
+                        <span class="dot origin"></span>
+                        <span class="address">Cotonou, Dantokpa</span>
+                    </div>
+                    <div class="line"></div>
+                    <div class="point">
+                        <span class="dot dest"></span>
+                        <span class="address">Calavi, Carrefour IITA</span>
+                    </div>
+                </div>
+                <div class="status-box">
+                    <span class="badge badge-ongoing">En cours</span>
+                    <span class="time">Arrivée estimée : 14:15</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Past Order -->
+        <div class="card order-card">
+            <div class="order-id">#CMD-7402</div>
+            <div class="order-details">
+                <div class="route">
+                    <div class="point">
+                        <span class="dot origin"></span>
+                        <span class="address">Parakou, Centre-ville</span>
+                    </div>
+                    <div class="line"></div>
+                    <div class="point">
+                        <span class="dot dest"></span>
+                        <span class="address">Cotonou, Fidjrossè</span>
+                    </div>
+                </div>
+                <div class="status-box">
+                    <span class="badge badge-delivered">Livré</span>
+                    <span class="price">4 500 FCFA</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>

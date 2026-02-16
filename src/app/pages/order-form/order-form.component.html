@@ -1,0 +1,99 @@
+<div class="order-page">
+    <div class="page-header">
+        <button class="back-btn" routerLink="/client/dashboard" aria-label="Retour">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="header-text">
+            <h1>Nouvelle Commande</h1>
+            <p>Remplissez les détails de votre livraison</p>
+        </div>
+    </div>
+
+    <form class="order-form">
+        <div class="form-section modern-group">
+            <div class="section-badge"><i class="fa-solid fa-map-location-dot"></i> Itinéraire</div>
+            <div class="input-stack-modern">
+                <div class="input-field-premium">
+                    <span class="field-icon-box"><i class="fa-solid fa-location-dot origin-glow"></i></span>
+                    <div class="field-content">
+                        <input type="text" id="pickup" required placeholder=" ">
+                        <label for="pickup">Adresse de récupération</label>
+                        <div class="field-focus-line"></div>
+                    </div>
+                </div>
+
+                <div class="route-connector">
+                    <div class="dots"></div>
+                </div>
+
+                <div class="input-field-premium">
+                    <span class="field-icon-box"><i class="fa-solid fa-flag-checkered dest-glow"></i></span>
+                    <div class="field-content">
+                        <input type="text" id="delivery" required placeholder=" ">
+                        <label for="delivery">Adresse de livraison</label>
+                        <div class="field-focus-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section modern-group">
+            <div class="section-badge"><i class="fa-solid fa-box-open"></i> Contenu</div>
+            <div class="input-field-premium textarea-field">
+                <div class="field-content">
+                    <textarea id="description" required placeholder=" "></textarea>
+                    <label for="description">Que livrons-nous ?</label>
+                    <div class="field-focus-line"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section modern-group">
+            <div class="section-badge"><i class="fa-solid fa-wallet"></i> Paiement</div>
+            <div class="payment-grid">
+                <label class="payment-card-modern">
+                    <input type="radio" name="payment" value="cash" checked>
+                    <div class="card-inner">
+                        <div class="method-icon cash"><i class="fa-solid fa-money-bill-1-wave"></i></div>
+                        <span class="method-name">Espèces</span>
+                        <div class="check-mark"><i class="fa-solid fa-circle-check"></i></div>
+                    </div>
+                </label>
+
+                <label class="payment-card-modern">
+                    <input type="radio" name="payment" value="mtn">
+                    <div class="card-inner">
+                        <div class="method-icon mtn"><i class="fa-solid fa-mobile-button"></i></div>
+                        <span class="method-name">MTN MoMo</span>
+                        <div class="check-mark"><i class="fa-solid fa-circle-check"></i></div>
+                    </div>
+                </label>
+
+                <label class="payment-card-modern">
+                    <input type="radio" name="payment" value="moov">
+                    <div class="card-inner">
+                        <div class="method-icon moov"><i class="fa-solid fa-sim-card"></i></div>
+                        <span class="method-name">Moov Money</span>
+                        <div class="check-mark"><i class="fa-solid fa-circle-check"></i></div>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <div class="summary-container glass-card">
+            <div class="summary-row">
+                <span class="label">Total estimé</span>
+                <span class="value">2 500 <small>FCFA</small></span>
+            </div>
+            <div class="info-alert">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>Le tarif définitif sera confirmé par le livreur.</span>
+            </div>
+        </div>
+
+        <button type="button" class="btn-submit-premium" (click)="submitOrder()">
+            <span>Confirmer l'expédition</span>
+            <div class="btn-icon"><i class="fa-solid fa-paper-plane"></i></div>
+        </button>
+    </form>
+</div>

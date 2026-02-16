@@ -1,0 +1,241 @@
+.admin-dashboard {
+    animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.admin-overview {
+    margin-bottom: 2.5rem;
+    padding-top: 1rem;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.section-title h1 {
+    font-size: 1.75rem;
+    margin: 0;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+.section-title h1 i {
+    margin-right: 8px;
+    font-size: 1.5rem;
+}
+
+.date {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    font-weight: 700;
+    background: #f1f5f9;
+    padding: 0.4rem 0.8rem;
+    border-radius: 10px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.stat-card {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    position: relative;
+    overflow: hidden;
+    border: none;
+    box-shadow: var(--shadow-md);
+}
+
+.stat-icon-bg {
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    font-size: 4rem;
+    opacity: 0.1;
+    transform: rotate(-15deg);
+}
+
+.stat-card.revenue {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+    color: var(--white);
+    grid-column: span 2;
+}
+
+.stat-card.revenue .stat-label {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 600;
+}
+
+.stat-card.orders {
+    background: var(--white);
+    border: 1px solid #f1f5f9;
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.stat-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+}
+
+.trend {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.4rem 0.6rem;
+    background: rgba(16, 185, 129, 0.2);
+    color: #065f46;
+    border-radius: 8px;
+    width: fit-content;
+    margin-top: 0.5rem;
+}
+
+.admin-actions h3,
+.livreurs-liste h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1.25rem;
+    font-weight: 800;
+}
+
+.validation-card {
+    border-top: 4px solid var(--accent) !important;
+}
+
+.client-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.client-name {
+    font-weight: 800;
+    font-size: 1rem;
+    color: var(--text-main);
+}
+
+.time {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.order-preview {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.order-preview span i {
+    margin-right: 6px;
+}
+
+.order-preview .price {
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.actions .btn {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+    border-radius: 12px;
+}
+
+.livreurs-liste {
+    margin-top: 2.5rem;
+}
+
+.livreurs-liste .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+}
+
+.count {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--primary);
+    background: #eff6ff;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+}
+
+.livreur-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    border: 1px solid #f1f5f9;
+}
+
+.livreur-meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.avatar-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.avatar-box.motorcycle {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.avatar-box.bicycle {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.livreur-meta .name {
+    font-weight: 800;
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+}
+
+.livreur-meta .role {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
